@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meu Planner 2027 | Ordem na rotina, calma na alma</title>
+<meta name="description" content="Planner digital 2027 para organizar rotina, metas, finanças, hábitos e vida espiritual.">
+<meta name="theme-color" content="#1f3a68">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f1f5fb;--card:#fcfdff;--ink:#22212b;--mut:#666575;--line:#d3ddec;--s:#1f3a68;--verde:#2f6b45;--roxo:#5b2a78;--branco:#9a7a22;--verm:#a3202e;--rosa:#b4557a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#121826;--card:#1a2234;--ink:#eceaf2;--mut:#a9a7b8;--line:#34425e}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#121826;--card:#1a2234;--ink:#eceaf2;--mut:#a9a7b8;--line:#34425e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 'Source Sans 3',sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;margin:0 0 8px;line-height:1.1}h1{font-size:2rem}h2{font-size:1.4rem}h3{font-size:1.1rem}
+header{background:var(--s);color:#fff;padding:24px 16px 16px;text-align:center}header p{margin:0}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;border-bottom:3px solid var(--s)}
+button{font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 14px;cursor:pointer}
+button.on{background:var(--s);color:#fff;border-color:var(--s)}
+main{max-width:1000px;margin:auto;padding:16px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;text-align:center}
+.g{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-bottom:12px}
+.box{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c,var(--s));border-radius:8px;padding:14px}
+textarea,input[type=text]{width:100%;font:inherit;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px}
+textarea{min-height:90px;resize:vertical}label{display:inline-flex;gap:5px;align-items:center;margin:4px 10px 0 0}input[type=checkbox]{accent-color:var(--s);width:17px;height:17px}
+small,.mut{color:var(--mut)}.f{color:var(--mut);margin:0 0 6px;font-size:.9rem}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin-bottom:12px}
+.cal b{text-align:center}.day{min-height:78px;text-align:left;padding:4px;overflow:hidden;font-size:.75rem;display:block}.day strong{font-size:1rem;display:block}
+.hoje{outline:2px solid var(--s)}
+.num{display:flex;flex-wrap:wrap;gap:5px}.num label{margin:0;border:1px solid var(--line);border-radius:6px;padding:4px 6px;min-width:52px}
+ul{padding-left:18px;margin:6px 0}
+@media(max-width:600px){.day{min-height:54px}.day span{display:none}}
+@media print{nav,.bar button{display:none}.box{break-inside:avoid}}
+h2{display:flex;align-items:center;gap:12px;margin:28px 0 14px}h2::after{content:"";flex:1;height:2px;background:var(--line)}.bar h2{margin:0}.bar h2::after{display:none}
+.months{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-bottom:12px}
+.mes{background:var(--card);border:2px solid var(--c);border-radius:14px;overflow:hidden}.mes>h3{background:var(--c);color:#fff;margin:0;padding:10px 14px;text-align:center}.mes>div{padding:12px;display:grid;gap:8px;--s:var(--c)}
+.row{border-bottom:1px dashed var(--line);padding-bottom:10px}.row input[type=text]{margin-top:6px}.row:last-child{border:0;padding:0}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin-bottom:12px}.chips button{border-bottom:4px solid var(--c)}.chips button.on{background:var(--c);color:#fff}
+input[type=date]{font:inherit;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px;width:100%}
+.big{font:600 3rem 'Cormorant Garamond',serif;margin:0;color:var(--s)}nav button{border-radius:20px}
+.box{border-radius:14px}
+header{margin:10px 10px 0;border-radius:18px;padding:36px 16px;outline:1px solid #d9b86c;outline-offset:-9px}
+header h1{font-size:2.8rem;color:#f0d9a0}header p{font:600 1.25rem 'Cormorant Garamond',serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid #c9a65a}
+h1,h2,h3{letter-spacing:.01em}h2{font-size:2rem}h3{font-size:1.4rem}h2::after{background:linear-gradient(90deg,#c9a65a,transparent)}
+.box{border-top-width:1px;box-shadow:inset 0 4px 0 var(--c,var(--s));padding-top:18px}.box>h3{color:var(--c,var(--s));border-bottom:1px solid var(--line);padding-bottom:6px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .box>h3{color:var(--ink)}:root:not([data-theme=light]) .big{color:#f0d9a0}}
+:root[data-theme=dark] .box>h3{color:var(--ink)}:root[data-theme=dark] .big{color:#f0d9a0}
+.mes>h3{padding:14px;box-shadow:inset 0 -3px 0 #d9b86c}
+.obra{text-align:center;border:1px solid #c9a65a;outline:1px solid #c9a65a;outline-offset:4px;border-radius:10px;padding:18px;margin:8px 0 20px;background:var(--card)}.obra h2{display:block;margin:4px 0}.obra h2::after{display:none}.obra p{margin:0}
+.minis{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}.minis>div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center}.mini{display:grid;grid-template-columns:repeat(7,1fr);font-size:.75rem}.mini i{font-style:normal}
+.dots{min-height:240px;background-image:radial-gradient(var(--mut) 1px,transparent 1px);background-size:18px 18px}.pauta{min-height:240px;line-height:28px;background-image:repeating-linear-gradient(transparent 0 27px,var(--line) 27px 28px);background-attachment:local}
+
+/* Camada de produto: utilidades, acessibilidade e impressão */
+.utility{max-width:1000px;margin:12px auto 0;padding:0 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.utility .actions{display:flex;gap:7px;flex-wrap:wrap}
+.utility button{border-radius:999px;font-size:.92rem;padding:8px 13px}
+.utility button.primary{background:var(--s);color:#fff;border-color:var(--s)}
+.save-state{font-size:.82rem;color:var(--mut)}
+.notice{max-width:1000px;margin:10px auto 0;padding:0 16px}
+.notice-inner{background:var(--card);border:1px solid var(--line);border-left:4px solid #c9a65a;border-radius:10px;padding:10px 13px;font-size:.9rem;color:var(--mut)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:20;background:#1f3a68;color:#fff;padding:10px 16px;border-radius:999px;box-shadow:0 5px 24px #0003;max-width:calc(100vw - 30px);text-align:center}
+.help-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.help-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px}
+.help-card h3{color:var(--s)}
+header .edition{display:inline-block;margin-top:12px;padding:4px 12px;border:1px solid #c9a65a;border-radius:99px;color:#f0d9a0;font:600 .8rem 'Source Sans 3',sans-serif;letter-spacing:.08em;text-transform:uppercase}
+footer{max-width:1000px;margin:20px auto;padding:14px 16px 28px;text-align:center;color:var(--mut);font-size:.82rem}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #c9a65a;outline-offset:2px}
+@media(max-width:600px){.utility{align-items:flex-start}.utility .actions{width:100%}.utility button{flex:1}.save-state{width:100%}}
+@media print{.utility,.notice,footer,.toast{display:none!important}body{background:#fff;color:#111}header{break-after:avoid}main{max-width:none}.box,.mes{box-shadow:none;break-inside:avoid}}
+
+</style></head><body>
+<header><h1>Meu Planner 2027</h1><p>Ordem na rotina, calma na alma</p><span class="edition">Edição digital · 2027</span></header>
+<nav id="nav"></nav>
+<section class="utility" aria-label="Ferramentas do planner">
+  <div class="actions">
+    <button class="primary" type="button" id="backupOut">↓ Fazer backup</button>
+    <button type="button" id="backupIn">↑ Restaurar backup</button>
+    <button type="button" id="printPlanner">Imprimir / PDF</button>
+    <button type="button" id="helpOpen">Como usar</button>
+    <input id="backupFile" type="file" accept="application/json,.json" hidden>
+  </div>
+  <span class="save-state" id="saveState" role="status" aria-live="polite">Seus dados são salvos neste navegador.</span>
+</section>
+<div class="notice"><div class="notice-inner"><strong>Dica importante:</strong> faça um backup regularmente para guardar seus registros e conseguir transferi-los para outro dispositivo.</div></div>
+<main id="app"></main>
+<footer>Meu Planner 2027 · Um espaço de organização, propósito e vida espiritual.<br>Seus preenchimentos ficam armazenados localmente no navegador deste dispositivo.</footer>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script>
+const M='Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro Dezembro'.split(' '),DS='Domingo Segunda Terça Quarta Quinta Sexta Sábado'.split(' ');
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const dt=s=>new Date(s+'T12:00'),add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12);
+// data|nome|cor (b branco, v vermelho, r roxo, s rosa, g verde)|P = preceito
+const F=`2026-11-29|1º Domingo do Advento|r
+2026-12-06|2º Domingo do Advento|r
+2026-12-08|Imaculada Conceição|b|P
+2026-12-12|N. Sra. de Guadalupe|b
+2026-12-13|3º Domingo do Advento (Gaudete) · Santa Luzia|s
+2026-12-20|4º Domingo do Advento|r
+2026-12-25|Natal do Senhor|b|P
+2026-12-27|Sagrada Família|b
+2027-01-01|Santa Maria, Mãe de Deus|b|P
+2027-01-03|Epifania do Senhor|b
+2027-01-10|Batismo do Senhor|b
+2027-01-20|São Sebastião|v
+2027-01-25|Conversão de São Paulo|b
+2027-01-28|Santo Tomás de Aquino|b
+2027-02-02|Apresentação do Senhor|b
+2027-02-10|Cinzas: jejum e abstinência|r
+2027-02-11|N. Sra. de Lourdes|r
+2027-02-22|Cátedra de São Pedro|b
+2027-03-07|4º Domingo da Quaresma (Laetare)|s
+2027-03-19|São José|b
+2027-03-21|Domingo de Ramos|v
+2027-03-25|Quinta-feira Santa|b
+2027-03-26|Sexta-feira Santa: jejum e abstinência|v
+2027-03-27|Sábado Santo e Vigília Pascal|b
+2027-03-28|Páscoa da Ressurreição|b
+2027-04-04|Divina Misericórdia|b
+2027-04-05|Anunciação do Senhor|b
+2027-04-29|Santa Catarina de Sena|b
+2027-05-09|Ascensão do Senhor|b
+2027-05-13|N. Sra. de Fátima|b
+2027-05-16|Pentecostes|v
+2027-05-17|Maria, Mãe da Igreja|b
+2027-05-23|Santíssima Trindade|b
+2027-05-27|Corpus Christi|b|P
+2027-05-31|Visitação de Maria|b
+2027-06-04|Sagrado Coração de Jesus|b
+2027-06-05|Imaculado Coração de Maria|b
+2027-06-13|Santo Antônio (devoção)|g
+2027-06-24|Natividade de São João Batista|b
+2027-07-04|São Pedro e São Paulo|v
+2027-07-16|N. Sra. do Carmo|b
+2027-07-22|Santa Maria Madalena|b
+2027-07-26|São Joaquim e Santa Ana|b
+2027-08-04|São João Maria Vianney|b
+2027-08-06|Transfiguração do Senhor|b
+2027-08-11|Santa Clara|b
+2027-08-15|Assunção de Maria|b
+2027-08-27|Santa Mônica|b
+2027-08-28|Santo Agostinho|b
+2027-09-08|Natividade de Maria|b
+2027-09-14|Exaltação da Santa Cruz|v
+2027-09-15|N. Sra. das Dores|b
+2027-09-29|Santos Arcanjos|b
+2027-10-01|Santa Teresinha|b
+2027-10-04|São Francisco de Assis|b
+2027-10-12|N. Sra. Aparecida|b
+2027-10-15|Santa Teresa de Ávila|b
+2027-10-22|São João Paulo II|b
+2027-10-25|Santo Antônio de Sant’Ana Galvão|b
+2027-11-02|Fiéis Defuntos (Finados)|r
+2027-11-07|Todos os Santos|b
+2027-11-21|Cristo Rei|b
+2027-11-22|Santa Cecília|v
+2027-11-28|1º Domingo do Advento (Ano C)|r
+2027-12-05|2º Domingo do Advento|r
+2027-12-08|Imaculada Conceição|b|P
+2027-12-12|3º Domingo do Advento (Gaudete)|s
+2027-12-19|4º Domingo do Advento|r
+2027-12-25|Natal do Senhor|b|P
+2027-12-26|Sagrada Família|b`.split('\n').reduce((o,l)=>{let[d,n,c,p]=l.split('|');o[d]={n,c,p};return o},{});
+const C={b:'branco',v:'verm',r:'roxo',s:'rosa',g:'verde'};
+const season=k=>k<'2026-12-25'?['Advento','r']:k<'2027-01-11'?['Tempo do Natal','b']:k<'2027-02-10'?['Tempo Comum','g']:k<'2027-03-25'?['Quaresma','r']:k<'2027-03-28'?['Tríduo Pascal','b']:k<'2027-05-17'?['Tempo Pascal','b']:k<'2027-11-28'?['Tempo Comum','g']:k<'2027-12-25'?['Advento','r']:['Tempo do Natal','b'];
+const col=k=>`var(--${C[(F[k]||{}).c||season(k)[1]]})`;
+const MIN=dt('2026-11-29'),MAX=dt('2027-12-31');
+let now=new Date();let cur=now<MIN?MIN:now>MAX?dt('2027-01-01'):dt(iso(now)),view='semana',S={};
+try{S=JSON.parse(localStorage.getItem('planner-vida')||'{}')}catch(e){}
+const esc=s=>String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const ta=(k,p)=>`<textarea data-k="${k}" placeholder="${p}" aria-label="${p}">${esc(S[k])}</textarea>`;
+const inp=(k,p)=>`<input type="text" data-k="${k}" placeholder="${p}" aria-label="${p}" value="${esc(S[k])}">`;
+const ck=(k,t)=>`<label><input type="checkbox" data-k="${k}" ${S[k]?'checked':''}>${t}</label>`;
+const box=(t,h,c)=>`<section class="box"${c?` style="--c:${c}"`:''}><h3>${t}</h3>${h}</section>`;
+const bar=t=>`<div class="bar"><button data-go="-1">Anterior</button><h2>${t}</h2><button data-go="1">Próximo</button></div>`;
+const rosary=d=>['Gloriosos','Gozosos','Dolorosos','Gloriosos','Luminosos','Dolorosos','Gozosos'][d];
+const CORES='#1f3a68 #2d5a8e #3f4f8a #2b6777 #3c6ea5 #24507a #2f6f80 #4a6490 #355e6e #4b4f8c #4a5a78 #172e57'.split(' ');
+const mbox=(m,h)=>`<section class="mes" style="--c:${CORES[m]}"><h3>${M[m]}</h3><div>${h}</div></section>`;
+const AREAS=['Espiritual','Família','Trabalho','Vida intelectual e cultural','Amizades','Cuidado comigo'];
+const OBRAS=[['Adoração dos Magos','Giotto'],['Cântico de Simeão','Rembrandt'],['A Anunciação','Fra Angelico'],['A Ressurreição','Piero della Francesca'],['Madona do Prado','Rafael'],['A Última Ceia','Leonardo da Vinci'],['A Leitora','Renoir'],['Assunção da Virgem','Ticiano'],['São Miguel e o dragão','Rafael'],['Virgem do Rosário','Murillo'],['O Angelus','Millet'],['Adoração dos Pastores','Caravaggio']];
+const V={
+ano(){const mini=y=>`<div class="minis">${M.map((n,m)=>`<div><b>${n}</b><div class="mini">${'DSTQQSS'.split('').map(x=>'<i>'+x+'</i>').join('')}${'<i></i>'.repeat(new Date(y,m,1).getDay())}${Array.from({length:new Date(y,m+1,0).getDate()},(_,d)=>'<i>'+(d+1)+'</i>').join('')}</div></div>`).join('')}</div>`;
+return `<h2>Exame de 2026</h2><div class="g">${box('Pontos altos',ta('x1','O que foi graça em 2026'))}${box('Pontos baixos',ta('x2','O que pesou e o que faltou'))}${box('O que aprendi',ta('x3','O que levo para 2027'))}</div>
+<h2>Mapa para 2027</h2><div class="g">${AREAS.map((a,i)=>box(a,ta('map'+i,'O que desejo nesta área'))).join('')}</div>
+<h2>Três metas de luta</h2><div class="g">${[1,2,3].map(i=>box('Meta '+i,inp('m3'+i,'O que vou combater ou conquistar')+ta('m3p'+i,'Como e quando')+ck('m3c'+i,'Alcançada'))).join('')}</div>
+<h2>Os doze meses</h2><div class="g">${M.map((n,i)=>box(n,inp('am'+i,'Plano principal'))).join('')}</div>
+<h2>Carta para mim</h2>${box('Escrevo agora, leio no fim do ano',ta('carta','Querida eu do fim de 2027…'))}
+<h2>Calendário 2027</h2>${mini(2027)}<h2>Calendário 2028</h2>${mini(2028)}`},
+mes(){if(cur.getFullYear()<2027)cur=dt('2027-01-01');const y=2027,m=cur.getMonth(),p=y+'-'+m,o=OBRAS[m];let cal=DS.map(d=>`<b>${d.slice(0,3)}</b>`).join('')+'<i></i>'.repeat(new Date(y,m,1).getDay());
+for(let d=new Date(y,m,1,12);d.getMonth()==m;d=add(d,1)){let k=iso(d),f=F[k];cal+=`<button class="day" data-day="${k}"><strong>${d.getDate()}${f?' ✝':''}</strong><span>${esc((S[k]||'').split('\n')[0]||(f?f.n:''))}</span></button>`}
+return bar(M[m]+' 2027')+'<div class="chips">'+M.map((n,i)=>`<button data-m="${i}" style="--c:${CORES[i]}" class="${i==m?'on':''}">${n.slice(0,3)}</button>`).join('')+`</div><div class="obra"><small>Obra do mês</small><h2>${o[0]}</h2><p>${o[1]}</p></div>
+<div class="g">${box('Três prioridades',[1,2,3].map(i=>ck(p+'pc'+i,'')+inp(p+'pr'+i,'Prioridade '+i)).join(''))}${box('Afazeres do mês',ta(p+'m','Uma tarefa por linha'))}${box('Horários fixos da semana',ta('horarios','Oração, trabalho, refeições, descanso'))}</div>
+<h2>Calendário</h2><div class="cal">${cal}</div>${box('Datas importantes',ta(p+'n','Aniversários, compromissos, festas'))}
+<h2>Finanças</h2><div class="g">${[['f','Gastos fixos'],['ob','Objetivos'],['e','Ganhos'],['gd','Economias'],['inv','Investimentos']].map(([k,t])=>box(t,ta(p+k,t+' do mês'))).join('')}</div>
+<h2>Exame mensal</h2><div class="months">${AREAS.map((a,i)=>`<section class="mes" style="--c:${CORES[m]}"><h3>${a}</h3><div>${inp('ex'+m+'a'+i,'O que avançou')}${inp('ex'+m+'r'+i,'O que recuou')}${inp('ex'+m+'c'+i,'Como melhorar')}</div></section>`).join('')}</div>
+<h2>Páginas livres</h2><div class="g">${box('Pontilhada',`<textarea class="dots" data-k="${p}pt" aria-label="Página pontilhada">${esc(S[p+'pt'])}</textarea>`)}${box('Pautada',`<textarea class="pauta" data-k="${p}pa" aria-label="Página pautada">${esc(S[p+'pa'])}</textarea>`)}</div>`},
+
+missa(){return `<p class="mut">Domingos de 2027. Marque a presença e guarde o que levou de cada Missa.</p><div class="months">`+M.map((n,m)=>{let h='';for(let d=dt('2027-01-03');d.getFullYear()==2027;d=add(d,7))if(d.getMonth()==m){let k=iso(d);h+=`<div class="row">${ck('md'+k,`<b>Dia ${d.getDate()}</b>${F[k]?' · '+F[k].n:''}`)}${inp('mdt'+k,'O que levo desta Missa')}</div>`}return mbox(m,h)}).join('')+'</div>'},
+leitura(){return `<div class="g">${box('Meta de leitura do ano',inp('lmeta','Quantos livros quero ler'))}${box('Lendo agora',inp('la','Título')+inp('lp','Página ou capítulo'))}${box('Quero ler',ta('lq','Livros, artigos, qualquer assunto'))}${box('Frases que marcaram',ta('lf','Citações e ideias'))}</div><h2>Doze livros do ano</h2><div class="g">${M.map((n,i)=>box('Livro '+(i+1),inp('lv'+i,'Título e autor')+ck('lvc'+i,'Lido')+inp('lvn'+i,'Avaliação de 1 a 5'))).join('')}</div><h2>Filmes</h2><div class="g">${[1,2,3,4,5,6].map(i=>box('Filme '+i,inp('fi'+i,'Título')+inp('fin'+i,'Avaliação de 1 a 5'))).join('')}</div><h2>Leituras mês a mês</h2><div class="months">${M.map((n,m)=>mbox(m,inp('lt'+m,'O que li')+ck('lok'+m,'Concluí')+ta('lr'+m,'O que aprendi'))).join('')}</div>`},
+confissao(){const n=M.filter((x,m)=>S['cf'+m]).length;return `${box('Ato de contrição','<p>Meu Deus, eu me arrependo de todo o coração de vos ter ofendido, porque sois infinitamente bom e amável, e o pecado vos desagrada. Proponho firmemente, com o auxílio da vossa graça, emendar-me e nunca mais pecar. Peço e espero o perdão das minhas culpas pela vossa infinita misericórdia. Amém.</p>')}<br><div class="g">${box('Confissões em 2027',`<p class="big" id="ncf">${n}</p><small>meses com confissão. A Igreja pede ao menos uma vez por ano.</small>`)}${box('Próxima confissão','<input type="date" data-k="cfp" aria-label="Data" value="'+esc(S.cfp)+'">'+inp('cfl','Paróquia e horário'))}${box('Antes de ir','<ul><li>Exame de consciência</li><li>Arrependimento e propósito</li><li>Confessar e cumprir a penitência</li></ul>')}</div><div class="months">${M.map((x,m)=>mbox(m,ck('cf'+m,'Confessei')+`<input type="date" data-k="cfd${m}" aria-label="Data da confissão" value="${esc(S['cfd'+m])}">`+inp('cfc'+m,'Confessor')+inp('cfo'+m,'Penitência')+ta('cfr'+m,'Direção recebida'))).join('')}</div>`},
+tempos(){const days=(p,a,b,skip)=>{let h='<div class="num">',n=0;for(let d=dt(a);iso(d)<=b;d=add(d,1))if(!(skip&&!d.getDay()))h+=ck(p+iso(d),`${d.getDate()}/${d.getMonth()+1}`);return h+'</div>'};
+return `<h2>Quaresma</h2><p>De 10 de fevereiro até a Quinta-feira Santa, 25 de março.</p><div class="g">${box('Oração',ta('qo','Meu propósito'),'var(--roxo)')}${box('Jejum',ta('qj','Do que vou me abster'),'var(--roxo)')}${box('Esmola',ta('qe','Como vou partilhar'),'var(--roxo)')}</div>${box('Os 40 dias (sem os domingos)',days('q','2027-02-10','2027-03-27',true),'var(--roxo)')}
+<h2 style="margin-top:20px">Semana Santa</h2><div class="g">${['Ramos 21/3','Quinta Santa 25/3','Sexta Santa 26/3','Vigília Pascal 27/3'].map((t,i)=>box(t,ck('ss'+i,'Participei')+ta('sst'+i,'Horário e meditação'),'var(--verm)')).join('')}</div>
+<h2>Advento 2026 e 2027</h2>${[['2026-11-29','2026-12-24'],['2027-11-28','2027-12-24']].map(([a,b])=>box('Advento '+a.slice(0,4),['1ª vela: esperança','2ª vela: paz','3ª vela: alegria','4ª vela: amor'].map((v,i)=>ck(a+'v'+i,v)).join('')+days('a',a,b)+ta(a+'t','Gestos para preparar o Natal'),'var(--roxo)')).join('<br>')}
+<h2>Quaresma de São Miguel</h2>${box('De 15 de agosto a 29 de setembro (devoção, sem os domingos)',ta('sm','Intenção e penitência')+days('sm','2027-08-15','2027-09-29',true),'var(--roxo)')}<h2>Novenas das grandes festas</h2>${box('Datas para começar',[['São José','10/3'],['Divina Misericórdia','26/3'],['Pentecostes','7/5'],['Sagrado Coração','26/5'],['N. Sra. do Carmo','7/7'],['Santa Teresinha','22/9'],['N. Sra. Aparecida','3/10'],['Imaculada Conceição','29/11'],['Natal','16/12']].map(([n,d],i)=>ck('nf'+i,n+' · começa em '+d)).join('<br>'))}<h2>Novenas do meu coração</h2><div class="g">${[1,2,3].map(n=>box('Novena '+n,inp('nv'+n,'Santo e intenção')+[1,2,3,4,5,6,7,8,9].map(i=>ck('nv'+n+'d'+i,i)).join(''))).join('')}</div>`},
+
+semana(){let a=add(cur,-cur.getDay()),w=iso(a),h=bar(`Semana de ${a.getDate()} de ${M[a.getMonth()]}`);
+h+=`<div class="g">${box('Foco da semana',ta(w+'i','O que mais importa nesta semana?'))}${box('Prioridades',[1,2,3].map(i=>ck(w+'c'+i,'')+inp(w+'p'+i,'Prioridade '+i)).join(''))}${box('Hábitos',['Exercício','Leitura','Água','Oração','Missa'].map((x,j)=>`<p><b>${x}</b><br>${DS.map((d,i)=>ck(w+'h'+j+i,d[0])).join('')}</p>`).join(''))}</div><div class="g">`;
+for(let i=0;i<7;i++){let d=add(a,i),k=iso(d),f=F[k];h+=box(`${DS[i]}, ${d.getDate()}/${d.getMonth()+1}`,`${f?`<p class="f">✝ ${f.n}</p>`:''}${i==5&&!['2027-01-01','2027-04-02','2027-06-04','2027-12-31'].includes(k)?'<p class="f">Dia de abstinência ou penitência</p>':''}${ta(k,'Compromissos e tarefas')}`)}
+return h+`</div><div class="g">${box('Horários fixos',ta('horarios','Acordar, oração, trabalho, refeições, dormir'))}${box('Metas da semana',ta(w+'mt','O que quero cumprir'))}${box('Pensamento da semana',ta(w+'pn','Copie uma frase de São Josemaria ou de outro santo'))}${box('Compras e recados',ta(w+'l','Lista'))}${box('Balanço da semana',ta(w+'g','O que deu certo, o que ajustar, gratidão'))}</div>`},
+vida(){return `<h2>Onde quero chegar</h2><div class="g">${box('Em 1 ano',ta('v1','Onde quero estar'))}${box('Em 5 anos',ta('v5','Onde quero estar'))}${box('Meus valores',ta('vv','Do que não abro mão'))}${box('Amizades para cultivar',ta('amz','Nome, aniversário, quando vou procurar'))}</div><h2>Fim do ano: analisar 2027</h2><div class="g">${box('Conquistas e graças',ta('f1','O que alcancei e recebi'))}${box('Dificuldades e aprendizados',ta('f2','O que aprendi'))}${box('Metas',ta('f3','Cumpridas, pendentes e abandonadas'))}${box('Cada área da vida',ta('f4','Nota final: fé, família, saúde, trabalho, finanças, lazer'))}${box('Para 2028',ta('f5','O que levo e o que mudo'))}</div>`}};
+const names={ano:'Ano',mes:'Mês',semana:'Semana',vida:'Plano de vida',confissao:'Confissões',missa:'Missas',tempos:'Quaresma e novenas',leitura:'Leituras e filmes'};
+
+V.ajuda=function(){return `<h2>Bem-vinda ao seu planner</h2>
+<p class="mut">Este espaço foi criado para ajudar você a planejar o ano com intenção, equilíbrio e constância. Comece aos poucos: não é necessário preencher tudo de uma vez.</p>
+<div class="help-grid">
+ <section class="help-card"><h3>1. Comece pelo ano</h3><p>Abra a seção <b>Ano</b>, revise o que viveu e escreva suas metas e prioridades para 2027.</p></section>
+ <section class="help-card"><h3>2. Planeje o mês</h3><p>Escolha até três prioridades, registre compromissos e acompanhe entradas, gastos, economias e objetivos.</p></section>
+ <section class="help-card"><h3>3. Organize a semana</h3><p>Defina seu foco, distribua tarefas por dia e acompanhe hábitos como oração, leitura, exercício e água.</p></section>
+ <section class="help-card"><h3>4. Cuide da vida espiritual</h3><p>Use as áreas de Missas, confissões, Quaresma, Advento e novenas como apoio à sua caminhada. Adapte os registros à sua realidade e orientação pastoral.</p></section>
+ <section class="help-card"><h3>5. Guarde seus registros</h3><p>Use <b>Fazer backup</b> para baixar um arquivo com seus preenchimentos. Para recuperar, clique em <b>Restaurar backup</b> e selecione esse arquivo.</p></section>
+ <section class="help-card"><h3>6. Imprima ou salve em PDF</h3><p>Use <b>Imprimir / PDF</b> e escolha “Salvar como PDF” nas opções de impressão do navegador. Para usar todos os campos interativos, prefira abrir o arquivo HTML.</p></section>
+</div>
+<h2>Alguns cuidados</h2>
+<div class="help-card"><ul><li>Os dados ficam salvos no armazenamento local do navegador; não existe sincronização automática entre aparelhos.</li><li>Não limpe os dados do navegador antes de exportar um backup.</li><li>O arquivo de backup contém suas anotações pessoais. Guarde-o em local seguro.</li><li>As datas litúrgicas e observâncias podem variar conforme calendário e orientações da sua diocese; confirme datas locais importantes.</li></ul></div>
+<h2>Um conselho para o ano</h2><div class="obra"><h2>Constância antes da perfeição</h2><p>Use o planner como apoio, não como cobrança. Recomeçar também faz parte do caminho.</p></div>`};
+
+function render(){
+nav.innerHTML=Object.keys(names).map(v=>`<button data-v="${v}" class="${v==view?'on':''}">${names[v]}</button>`).join('');app.innerHTML=V[view]()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset;
+if(x.v)location.hash=x.v;
+if(x.m){cur=new Date(2027,+x.m,1,12);render()}
+if(x.day){cur=dt(x.day);location.hash='semana'}
+if(x.go){const n=+x.go;let d=view=='mes'?new Date(cur.getFullYear(),cur.getMonth()+n,1,12):add(cur,7*n);cur=d<MIN?MIN:d>MAX?MAX:d;render()}});
+document.addEventListener('input',e=>{const t=e.target,k=t.dataset.k;if(!k)return;S[k]=t.type=='checkbox'?t.checked:t.value;if(window.ncf&&/^cf\d/.test(k))ncf.textContent=M.filter((x,m)=>S['cf'+m]).length;try{localStorage.setItem('planner-vida',JSON.stringify(S));updateSaveState()}catch(x){toast('Armazenamento cheio. Faça um backup e libere espaço no navegador.')}});
+
+const toast=(msg)=>{const el=document.getElementById('toast');el.textContent=msg;el.hidden=false;clearTimeout(window.__toastTimer);window.__toastTimer=setTimeout(()=>el.hidden=true,3600)};
+const updateSaveState=()=>{const el=document.getElementById('saveState');if(el)el.textContent='Salvo neste navegador · '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});};
+document.getElementById('backupOut').addEventListener('click',()=>{
+  try{
+    const payload={product:'Meu Planner 2027',version:1,createdAt:new Date().toISOString(),data:S};
+    const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+    const url=URL.createObjectURL(blob),a=document.createElement('a');
+    a.href=url;a.download='meu-planner-2027-backup.json';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+    toast('Backup baixado. Guarde esse arquivo em local seguro.');
+  }catch(err){toast('Não foi possível criar o backup neste navegador.');}
+});
+document.getElementById('backupIn').addEventListener('click',()=>document.getElementById('backupFile').click());
+document.getElementById('backupFile').addEventListener('change',async e=>{
+  const file=e.target.files&&e.target.files[0];if(!file)return;
+  try{
+    const parsed=JSON.parse(await file.text());
+    const data=parsed&&parsed.data&&typeof parsed.data==='object'&&!Array.isArray(parsed.data)?parsed.data:null;
+    if(!data)throw new Error('Formato inválido');
+    if(!confirm('Restaurar este backup substituirá os dados atuais deste planner. Deseja continuar?')){e.target.value='';return;}
+    S=data;localStorage.setItem('planner-vida',JSON.stringify(S));render();updateSaveState();toast('Backup restaurado com sucesso.');
+  }catch(err){toast('Arquivo inválido ou incompatível. Seus dados atuais foram mantidos.');}
+  e.target.value='';
+});
+document.getElementById('printPlanner').addEventListener('click',()=>window.print());
+document.getElementById('helpOpen').addEventListener('click',()=>{view='ajuda';location.hash='ajuda';render();window.scrollTo({top:0,behavior:'smooth'});});
+
+const route=()=>{const h=location.hash.slice(1);view=Object.hasOwn(V,h)?h:'ano';render()};
+addEventListener('hashchange',route);route();updateSaveState();
+</script></body></html>

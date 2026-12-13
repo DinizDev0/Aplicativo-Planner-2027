@@ -1,0 +1,63 @@
+MEU PLANNER 2027 — PROJETO ANDROID
+=================================
+
+Este pacote contém a versão HTML do planner preparada como base de um app Android usando Capacitor.
+Ele ainda NÃO é um APK instalável. O APK precisa ser compilado em um computador com Android Studio,
+Android SDK e JDK configurados.
+
+REQUISITOS
+----------
+- Computador Windows, macOS ou Linux (não é possível compilar APK diretamente no iPhone).
+- Node.js LTS e npm.
+- Android Studio com Android SDK instalado.
+- JDK compatível com a versão do Android Gradle Plugin instalada pelo Capacitor.
+
+PASSO A PASSO
+-------------
+1. Extraia este ZIP em uma pasta do computador.
+2. Abra um terminal nessa pasta.
+3. Execute:
+
+   npm install
+   npx cap add android
+   npx cap sync android
+   npx cap open android
+
+4. No Android Studio, aguarde a sincronização do Gradle e a instalação dos componentes solicitados.
+5. Para testar, conecte um aparelho Android com depuração USB ativada ou crie um emulador e pressione Run.
+6. Para gerar o APK: menu Build > Build Bundle(s) / APK(s) > Build APK(s).
+7. O Android Studio mostrará o caminho do APK gerado. Normalmente:
+   android/app/build/outputs/apk/debug/app-debug.apk
+
+PARA ATUALIZAR O CONTEÚDO WEB
+-----------------------------
+Substitua www/index.html pela nova versão e execute:
+
+   npx cap sync android
+
+IDENTIFICAÇÃO DO APP
+--------------------
+Nome: Meu Planner 2027
+ID Android: br.com.arrazus.meuplanner2027
+Versão inicial: 1.0.0
+
+OBSERVAÇÕES IMPORTANTES
+-----------------------
+- Os dados do planner continuam usando armazenamento local do WebView/aplicativo. Não há sincronização
+  automática entre dispositivos ou nuvem.
+- Faça backups regularmente. Antes de publicar comercialmente, teste exportação e restauração de backup,
+  impressão/PDF, navegação, teclado, rolagem e persistência de dados em aparelhos Android reais.
+- O arquivo HTML usa fontes do Google Fonts pela internet; sem conexão, o navegador usa fontes alternativas.
+- Para publicar na Google Play, normalmente será necessário gerar um Android App Bundle (.aab), configurar
+  assinatura de produção, ficha da loja, política de privacidade e cumprir as exigências vigentes do Google Play.
+- Este pacote é um projeto-fonte de preparação, não um APK assinado nem uma publicação na loja.
+
+COMPILAÇÃO NA NUVEM (OPÇÃO SEM COMPUTADOR)
+------------------------------------------
+O projeto também inclui .github/workflows/android-apk.yml para compilar um APK de teste no GitHub Actions.
+Para usar, será necessário criar uma conta/repositório no GitHub, enviar o conteúdo deste projeto ao repositório,
+abrir a aba Actions, selecionar “Build Meu Planner 2027 APK” e executar “Run workflow”. Ao terminar, baixar o
+artefato “meu-planner-2027-apk-debug”. O GitHub exige conta e permissões adequadas para executar Actions.
+
+Esse APK é de depuração para instalação/teste. Para venda e distribuição ampla, será preciso preparar uma
+versão de produção assinada e gerar o formato exigido pela loja (AAB), além de concluir os testes e requisitos legais.
